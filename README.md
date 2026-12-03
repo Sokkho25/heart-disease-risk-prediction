@@ -2,7 +2,7 @@
 
 A supervised machine learning classification project studying clinical risk factors for coronary heart disease using the **UCI Heart Disease (Cleveland)** dataset.
 
-**Project Status:** Initial repository setup complete; awaiting proposal review.
+**Project Status:** Proposal submitted via PR #1 for classification study review.
 
 ## Overview
 This project explores binary classification techniques (Logistic Regression and Random Forest) to predict the presence of heart disease from standard noninvasive clinical measurements.
